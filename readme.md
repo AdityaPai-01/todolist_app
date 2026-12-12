@@ -1,4 +1,4 @@
-# PyLISTS Todo-List Application
+# Task Management Application
 
 ## Project Overview
 
